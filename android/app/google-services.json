@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "78091028380",
+    "project_id": "pylearn-final",
+    "storage_bucket": "pylearn-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78091028380:android:1859365c3d853e718a6a59",
+        "android_client_info": {
+          "package_name": "com.example.pdf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIIWQeHai3QKbEN-O0ZAsvpR3KUM-Tpz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78091028380:android:e3002f4cb29f34a28a6a59",
+        "android_client_info": {
+          "package_name": "com.example.pycobrinha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIIWQeHai3QKbEN-O0ZAsvpR3KUM-Tpz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78091028380:android:c9a0eeca70fd95d38a6a59",
+        "android_client_info": {
+          "package_name": "com.example.pyt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIIWQeHai3QKbEN-O0ZAsvpR3KUM-Tpz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
